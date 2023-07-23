@@ -1,5 +1,3 @@
-# FAQ
-
 ### How to remove duplicates from exported list that's already in [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json)?
  
 > * Go to https://replit.com/@rahaaatul/UAD-Duplicate-Filter?v=1
