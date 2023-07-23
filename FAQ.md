@@ -1,5 +1,3 @@
-# FAQ
-
 <details>
 
   **<summary>How to remove duplicates from my exported list that's already in uad_lists.json?</summary>**
