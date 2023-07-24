@@ -1,4 +1,4 @@
-### How to remove duplicates from exported list that's already in [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json)?
+### Remove duplicates from exported list matching [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json) packages
  
 1. Go to https://replit.com/@rahaaatul/UAD-Duplicate-Filter?v=1
 2. Fork the repl
@@ -8,7 +8,7 @@
 
 ***
 
-### How to automatically create a list like [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json) for your exported list?
+### Generate a list like [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json) for your exported list
 
 1. Go to https://replit.com/@rahaaatul/UAD-Automate-List?v=1
 2. Fork the repl
@@ -19,7 +19,7 @@
 Now you are ready to add details for the packages! See [how to contribute](https://github.com/0x192/universal-android-debloater/wiki#how-to-contribute).
 ***
 
-### How to automatically add your list to [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json) and alphabetize it?
+### Automatically append your list to [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json) and alphabetize by ID
 1. Go to https://replit.com/@rahaaatul/AUADAA?v=1
 2. Fork the repl
 3. Remove the existing (if any) and add your own `new_uad_lists.json` and latest [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json)
