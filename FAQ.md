@@ -16,6 +16,7 @@
 4. Run the repl
 5. Download the `new_uad_lists.json`
 
+Now you are ready to add details for the packages! See [how to contribute](https://github.com/0x192/universal-android-debloater/wiki#how-to-contribute).
 ***
 
 ### How to automatically add your list to [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json) and alphabetize it?
@@ -24,4 +25,5 @@
 3. Remove the existing (if any) and add your own `new_uad_lists.json` and latest [`uad_lists.json`](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json)
 4. Run the repl
 5. Download the `merged_uad_lists.json`
-6. Commit
+
+Now you are ready to commit changes to the repository!
